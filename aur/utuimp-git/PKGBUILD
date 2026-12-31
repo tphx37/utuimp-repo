@@ -1,6 +1,6 @@
 # Maintainer: tphx37 <https://github.com/tphx37>
 pkgname=utuimp-git
-pkgver=4.0.4.r0.ge77c601
+pkgver=5.0.0.r0.g5c698f4
 pkgrel=1
 pkgdesc='Universal terminal user interface media player'
 arch=('x86_64' 'aarch64')
